@@ -5,7 +5,7 @@ config = {
     "listeners": {
         "default": {
             "type": "tcp",
-            "bind": "127.0.0.1:1883"
+            "bind": "0.0.0.0:1883"  # 127.0.0.1是本地监听 0.0.0.0是监听所有
         }
     },
     "sys_interval": 10,
